@@ -5453,6 +5453,7 @@ end IndexEffectsValues
 
 on VectorText.Init
    put empty into sFont
+   -- LETTERS BEGIN (made by LIB_FONT/tools/sync_letters.py from its letters.txt: do not edit here)
    put "00 40 46 06 00|06 40" into sFont["0"]
    put "10 20 26|16 36" into sFont["1"]
    put "00 40 43 03 06 46" into sFont["2"]
@@ -5495,7 +5496,26 @@ on VectorText.Init
    put "25 26" into sFont["."]
    put "20 24|25 26" into sFont["!"]
    put "06 40" into sFont["/"]
-   put "06 20 46 06" into sFont["^"] -- triangle, for lives
+   put "06 20 46 06" into sFont["^"]
+   put "11 33 15" into sFont[">"]
+   put "31 13 35" into sFont["<"]
+   put "30 10 16 36" into sFont["["]
+   put "10 30 36 16" into sFont["]"]
+   put "01 10 30 41 42 22 23|25 26" into sFont["?"]
+   put "25 16" into sFont[","]
+   put "21 22|24 15" into sFont[";"]
+   put "20 21" into sFont["'"]
+   put "10 11|30 31" into sFont[quote]
+   put "02 42|04 44" into sFont["="]
+   put "06 46" into sFont["_"]
+   put "06 40|00 11|35 46" into sFont["%"]
+   put "10 16|30 36|02 42|04 44" into sFont["#"]
+   put "11 35|31 15|03 43" into sFont["*"]
+   put "30 11 15 36" into sFont["("]
+   put "10 31 35 16" into sFont[")"]
+   put "00 46" into sFont["\"]
+   put "46 11 20 31 04 05 16 26 44" into sFont["&"]
+   -- LETTERS END
 end VectorText.Init
 
 ## Graphic points for a line of text. pX,pY = top-left, pSize = letter height in pixels.
