@@ -13,7 +13,9 @@ The `livecode-reviewer` agent uses this file.
 - Reserved / built-in names you can't use for variables, properties or params:
   - `engine` (engine graphics carry the custom property `Entity` = true);
   - `pi`, which is case-insensitive, so `pI` can't be a parameter (use `pIter`);
-  - `size`, `mode`.
+  - `size`, `mode`;
+  - our t / p prefixes can make one by accident (no upper or lower case): `pLayer` is `player`,
+    `tHere` is `there` (21 Dec 2026).
 - A missing `end if` can hide behind an extra one elsewhere. When a switch/case
   behaves strangely, count the ifs.
 - Watch for typos in keywords (`Fnction`): the compiler often reports a line
